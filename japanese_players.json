@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T10:48:28.036757+00:00",
+  "updatedAt": "2026-12-25T10:55:51.860398+00:00",
   "source": "API-Football",
   "teamCount": 16,
   "playerCount": 20,
@@ -25,85 +25,85 @@
       "teamId": 5527,
       "name": "Acad. Viseu",
       "message": "API error: access: Your account is suspended, check on https://dashboard.api-football.com.",
-      "updatedAt": "2026-12-21T10:56:28.445661+00:00"
+      "updatedAt": "2026-12-25T10:47:48.966108+00:00"
     },
     {
       "teamId": 263,
       "name": "Alavés",
       "message": "API error: access: Your account is suspended, check on https://dashboard.api-football.com.",
-      "updatedAt": "2026-12-21T10:56:42.437996+00:00"
+      "updatedAt": "2026-12-25T10:48:02.843343+00:00"
     },
     {
       "teamId": 9136,
       "name": "Amadora",
       "message": "API error: access: Your account is suspended, check on https://dashboard.api-football.com.",
-      "updatedAt": "2026-12-21T10:56:56.458647+00:00"
+      "updatedAt": "2026-12-25T10:48:16.841937+00:00"
     },
     {
       "teamId": 682,
       "name": "AZ",
       "message": "API error: access: Your account is suspended, check on https://dashboard.api-football.com.",
-      "updatedAt": "2026-12-21T10:58:06.446859+00:00"
+      "updatedAt": "2026-12-25T10:49:26.854783+00:00"
     },
     {
       "teamId": 81,
       "name": "Barça",
       "message": "API error: access: Your account is suspended, check on https://dashboard.api-football.com.",
-      "updatedAt": "2026-12-21T10:58:13.445099+00:00"
+      "updatedAt": "2026-12-25T10:49:33.854088+00:00"
     },
     {
       "teamId": 5721,
       "name": "Bodø/Glimt",
       "message": "API error: access: Your account is suspended, check on https://dashboard.api-football.com.",
-      "updatedAt": "2026-12-22T10:29:28.785118+00:00"
+      "updatedAt": "2026-12-25T10:50:01.846818+00:00"
     },
     {
       "teamId": 12,
       "name": "Bremen",
       "message": "API error: access: Your account is suspended, check on https://dashboard.api-football.com.",
-      "updatedAt": "2026-12-22T10:30:03.783654+00:00"
+      "updatedAt": "2026-12-25T10:50:36.851630+00:00"
     },
     {
       "teamId": 397,
       "name": "Brighton Hove",
       "message": "API error: access: Your account is suspended, check on https://dashboard.api-football.com.",
-      "updatedAt": "2026-12-22T10:30:24.783335+00:00"
+      "updatedAt": "2026-12-25T10:50:57.858375+00:00"
     },
     {
       "teamId": 5529,
       "name": "CD Nacional",
       "message": "API error: access: Your account is suspended, check on https://dashboard.api-football.com.",
-      "updatedAt": "2026-12-22T10:31:13.786478+00:00"
+      "updatedAt": "2026-12-25T10:51:46.851778+00:00"
     },
     {
       "teamId": 558,
       "name": "Celta",
       "message": "API error: access: Your account is suspended, check on https://dashboard.api-football.com.",
-      "updatedAt": "2026-12-22T10:31:20.785447+00:00"
+      "updatedAt": "2026-12-25T10:51:54.001982+00:00"
     },
     {
       "teamId": 1076,
       "name": "Coventry City",
       "message": "API error: access: Your account is suspended, check on https://dashboard.api-football.com.",
-      "updatedAt": "2026-12-22T10:31:55.786708+00:00"
+      "updatedAt": "2026-12-25T10:52:28.856329+00:00"
     },
     {
       "teamId": 560,
       "name": "Deportivo",
       "message": "API error: access: Your account is suspended, check on https://dashboard.api-football.com.",
-      "updatedAt": "2026-12-22T10:32:16.792267+00:00"
+      "updatedAt": "2026-12-25T10:52:49.882522+00:00"
     },
     {
       "teamId": 342,
       "name": "Derby County",
       "message": "API error: access: Your account is suspended, check on https://dashboard.api-football.com.",
-      "updatedAt": "2026-12-22T10:32:23.786720+00:00"
+      "updatedAt": "2026-12-25T10:52:56.850948+00:00"
     },
     {
       "teamId": 719,
       "name": "Elversberg",
       "message": "API error: access: Your account is suspended, check on https://dashboard.api-football.com.",
-      "updatedAt": "2026-12-22T10:32:44.787060+00:00"
+      "updatedAt": "2026-12-25T10:53:17.850367+00:00"
     },
     {
       "teamId": 5531,
