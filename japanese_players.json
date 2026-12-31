@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T11:04:07.175661+00:00",
+  "updatedAt": "2026-12-31T11:23:53.391220+00:00",
   "source": "API-Football",
   "teamCount": 16,
   "playerCount": 20,
@@ -11,7 +11,7 @@
     "unresolvedTeamCount": 53,
     "pendingProfileCount": 1841,
     "unknownProfileCount": 870,
-    "lastFullSquadCycleAt": "2026-12-28T11:53:57.306231+00:00",
+    "lastFullSquadCycleAt": "2026-12-31T11:19:34.382889+00:00",
     "isComplete": false
   },
   "unresolvedTeams": [
@@ -19,37 +19,37 @@
       "teamId": 1,
       "name": "1. FC Köln",
       "message": "API error: access: Your account is suspended, check on https://dashboard.api-football.com.",
-      "updatedAt": "2026-12-28T11:54:04.305572+00:00"
+      "updatedAt": "2026-12-31T11:19:41.386479+00:00"
     },
     {
       "teamId": 5527,
       "name": "Acad. Viseu",
       "message": "API error: access: Your account is suspended, check on https://dashboard.api-football.com.",
-      "updatedAt": "2026-12-28T11:54:11.297269+00:00"
+      "updatedAt": "2026-12-31T11:19:48.381438+00:00"
     },
     {
       "teamId": 263,
       "name": "Alavés",
       "message": "API error: access: Your account is suspended, check on https://dashboard.api-football.com.",
-      "updatedAt": "2026-12-28T11:54:25.298108+00:00"
+      "updatedAt": "2026-12-31T11:20:02.383454+00:00"
     },
     {
       "teamId": 9136,
       "name": "Amadora",
       "message": "API error: access: Your account is suspended, check on https://dashboard.api-football.com.",
-      "updatedAt": "2026-12-28T11:54:39.306775+00:00"
+      "updatedAt": "2026-12-31T11:20:16.383221+00:00"
     },
     {
       "teamId": 682,
       "name": "AZ",
       "message": "API error: access: Your account is suspended, check on https://dashboard.api-football.com.",
-      "updatedAt": "2026-12-28T11:55:49.311279+00:00"
+      "updatedAt": "2026-12-31T11:21:26.377909+00:00"
     },
     {
       "teamId": 81,
       "name": "Barça",
       "message": "API error: access: Your account is suspended, check on https://dashboard.api-football.com.",
-      "updatedAt": "2026-12-28T11:55:56.305927+00:00"
+      "updatedAt": "2026-12-31T11:21:33.390631+00:00"
     },
     {
       "teamId": 5721,
@@ -295,43 +295,43 @@
       "teamId": 7509,
       "name": "Sl. Bratislava",
       "message": "API error: access: Your account is suspended, check on https://dashboard.api-football.com.",
-      "updatedAt": "2026-12-27T10:33:52.142140+00:00"
+      "updatedAt": "2026-12-31T11:15:57.374961+00:00"
     },
     {
       "teamId": 529,
       "name": "Stade Rennais",
       "message": "API error: access: Your account is suspended, check on https://dashboard.api-football.com.",
-      "updatedAt": "2026-12-27T10:34:27.138775+00:00"
+      "updatedAt": "2026-12-31T11:16:32.374444+00:00"
     },
     {
       "teamId": 531,
       "name": "Troyes",
       "message": "API error: access: Your account is suspended, check on https://dashboard.api-football.com.",
-      "updatedAt": "2026-12-27T10:35:37.138754+00:00"
+      "updatedAt": "2026-12-31T11:17:42.373797+00:00"
     },
     {
       "teamId": 454,
       "name": "Venezia FC",
       "message": "API error: access: Your account is suspended, check on https://dashboard.api-football.com.",
-      "updatedAt": "2026-12-28T11:52:47.299546+00:00"
+      "updatedAt": "2026-12-31T11:18:24.383456+00:00"
     },
     {
       "teamId": 5720,
       "name": "Viking",
       "message": "API error: access: Your account is suspended, check on https://dashboard.api-football.com.",
-      "updatedAt": "2026-12-28T11:52:54.296239+00:00"
+      "updatedAt": "2026-12-31T11:18:31.375895+00:00"
     },
     {
       "teamId": 5543,
       "name": "Vitória SC",
       "message": "API error: access: Your account is suspended, check on https://dashboard.api-football.com.",
-      "updatedAt": "2026-12-28T11:53:08.300491+00:00"
+      "updatedAt": "2026-12-31T11:18:45.380468+00:00"
     },
     {
       "teamId": 76,
       "name": "Wolverhampton",
       "message": "API error: access: Your account is suspended, check on https://dashboard.api-football.com.",
-      "updatedAt": "2026-12-28T11:53:43.300021+00:00"
+      "updatedAt": "2026-12-31T11:19:20.373977+00:00"
     }
   ],
   "teams": [
