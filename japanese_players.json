@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T11:23:53.391220+00:00",
+  "updatedAt": "2027-01-01T11:33:48.188168+00:00",
   "source": "API-Football",
   "teamCount": 16,
   "playerCount": 20,
@@ -55,73 +55,73 @@
       "teamId": 5721,
       "name": "Bodø/Glimt",
       "message": "API error: access: Your account is suspended, check on https://dashboard.api-football.com.",
-      "updatedAt": "2026-12-28T11:56:24.310392+00:00"
+      "updatedAt": "2027-01-01T11:26:06.164663+00:00"
     },
     {
       "teamId": 12,
       "name": "Bremen",
       "message": "API error: access: Your account is suspended, check on https://dashboard.api-football.com.",
-      "updatedAt": "2026-12-28T11:56:59.303177+00:00"
+      "updatedAt": "2027-01-01T11:26:41.175988+00:00"
     },
     {
       "teamId": 397,
       "name": "Brighton Hove",
       "message": "API error: access: Your account is suspended, check on https://dashboard.api-football.com.",
-      "updatedAt": "2026-12-28T11:57:20.310647+00:00"
+      "updatedAt": "2027-01-01T11:27:02.169957+00:00"
     },
     {
       "teamId": 5529,
       "name": "CD Nacional",
       "message": "API error: access: Your account is suspended, check on https://dashboard.api-football.com.",
-      "updatedAt": "2026-12-29T11:19:02.492219+00:00"
+      "updatedAt": "2027-01-01T11:27:51.391004+00:00"
     },
     {
       "teamId": 558,
       "name": "Celta",
       "message": "API error: access: Your account is suspended, check on https://dashboard.api-football.com.",
-      "updatedAt": "2026-12-29T11:19:09.504932+00:00"
+      "updatedAt": "2027-01-01T11:27:58.174377+00:00"
     },
     {
       "teamId": 1076,
       "name": "Coventry City",
       "message": "API error: access: Your account is suspended, check on https://dashboard.api-football.com.",
-      "updatedAt": "2026-12-29T11:19:44.495565+00:00"
+      "updatedAt": "2027-01-01T11:28:33.384559+00:00"
     },
     {
       "teamId": 560,
       "name": "Deportivo",
       "message": "API error: access: Your account is suspended, check on https://dashboard.api-football.com.",
-      "updatedAt": "2026-12-29T11:20:05.518037+00:00"
+      "updatedAt": "2027-01-01T11:28:54.181964+00:00"
     },
     {
       "teamId": 342,
       "name": "Derby County",
       "message": "API error: access: Your account is suspended, check on https://dashboard.api-football.com.",
-      "updatedAt": "2026-12-29T11:20:12.485886+00:00"
+      "updatedAt": "2027-01-01T11:29:01.389685+00:00"
     },
     {
       "teamId": 719,
       "name": "Elversberg",
       "message": "API error: access: Your account is suspended, check on https://dashboard.api-football.com.",
-      "updatedAt": "2026-12-29T11:20:33.491260+00:00"
+      "updatedAt": "2027-01-01T11:29:22.189136+00:00"
     },
     {
       "teamId": 5531,
       "name": "Famalicão",
       "message": "API error: access: Your account is suspended, check on https://dashboard.api-football.com.",
-      "updatedAt": "2026-12-29T11:21:08.493825+00:00"
+      "updatedAt": "2027-01-01T11:29:57.408678+00:00"
     },
     {
       "teamId": 613,
       "name": "Fenerbahçe",
       "message": "API error: access: Your account is suspended, check on https://dashboard.api-football.com.",
-      "updatedAt": "2026-12-29T11:21:15.496769+00:00"
+      "updatedAt": "2027-01-01T11:30:04.387133+00:00"
     },
     {
       "teamId": 675,
       "name": "Feyenoord",
       "message": "API error: access: Your account is suspended, check on https://dashboard.api-football.com.",
-      "updatedAt": "2026-12-29T11:21:22.768868+00:00"
+      "updatedAt": "2027-01-01T11:30:11.180175+00:00"
     },
     {
       "teamId": 10601,
@@ -133,7 +133,7 @@
       "teamId": 19,
       "name": "Frankfurt",
       "message": "API error: access: Your account is suspended, check on https://dashboard.api-football.com.",
-      "updatedAt": "2026-12-29T11:21:36.513487+00:00"
+      "updatedAt": "2027-01-01T11:30:25.172983+00:00"
     },
     {
       "teamId": 44,
